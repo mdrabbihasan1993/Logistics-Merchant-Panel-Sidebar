@@ -1,0 +1,7 @@
+{
+  "name": "7ton Express Merchant Panel",
+  "description": "A comprehensive logistics and merchant dashboard featuring AI-powered fraud detection, real-time tracking, and financial management for 7ton express partners.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
